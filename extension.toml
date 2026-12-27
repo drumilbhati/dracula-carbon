@@ -1,0 +1,7 @@
+id = "dracula-carbon"
+name = "Dracula Carbon"
+version = "0.1.0"
+schema_version = 1
+authors = ["Drumil Bhati <drumilbhati5@gmail.com>"]
+description = "A high-contrast dark grey-black theme inspired by Dracula Darker and Ayu Darker, tuned for bright syntax and glossy screens."
+repository = "https://github.com/drumilbhati/dracula-carbon"
