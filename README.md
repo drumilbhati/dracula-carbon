@@ -2,6 +2,12 @@
 
 A high-contrast dark grey-black theme for [Zed](https://zed.dev) (and Zed forks such as [Suzuri](https://suzuri.ai)), inspired by Dracula Darker and Ayu Darker.
 
+## Screenshots
+
+![Dracula Carbon — Go functions and structs](assets/preview-functions.jpg)
+
+![Dracula Carbon — Go constants and imports](assets/preview-constants.jpg)
+
 ## Features
 
 - **Anti-glare neutral dark grey-black canvas:** `#141519` editor and integrated terminal, `#101115` panels and chrome.
